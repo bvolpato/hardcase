@@ -1,0 +1,121 @@
+.notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: var(--space-4);
+  padding: 11px 14px;
+  border: 1px solid;
+  border-radius: var(--radius-md);
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.notice svg {
+  margin-top: 2px;
+}
+
+.noticeBody {
+  min-width: 0;
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.info {
+  border-color: #cbdbe6;
+  background: var(--color-info-bg);
+  color: var(--color-info);
+}
+
+.warning {
+  border-color: #ecd8a8;
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.error {
+  border-color: #efc4b6;
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 40px var(--space-6);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.empty h3 {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.empty p {
+  max-width: 420px;
+}
+
+.loading {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  min-height: 360px;
+  color: var(--color-text-muted);
+}
+
+.spinner {
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--color-border);
+  border-top-color: var(--color-accent);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+.inlineEmpty {
+  padding: 28px 18px;
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.errorPanel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  max-width: 560px;
+  margin: 64px auto;
+  padding: 32px;
+  border: 1px solid #efc4b6;
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  text-align: center;
+  color: var(--color-danger);
+}
+
+.errorPanel h2 {
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.errorPanel p {
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.retry {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin-top: 6px;
+  padding: 8px 14px;
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+  font-weight: 550;
+}

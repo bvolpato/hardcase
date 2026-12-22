@@ -1,0 +1,57 @@
+:root {
+  --color-bg: #f5f4ef;
+  --color-surface: #fffefb;
+  --color-surface-muted: #f0efe8;
+  --color-surface-sunken: #e9e8e0;
+  --color-border: #e0ded5;
+  --color-border-strong: #c9c7bc;
+  --color-text: #1d211c;
+  --color-text-secondary: #464e41;
+  --color-text-muted: #6b7266;
+  --color-accent: #b4472e;
+  --color-accent-hover: #963923;
+  --color-accent-soft: #fbece6;
+  --color-link: #8a3520;
+  --color-success: #2b6139;
+  --color-success-bg: #e4f0e3;
+  --color-warning: #75500f;
+  --color-warning-bg: #fbf0d6;
+  --color-danger: #9a2e1e;
+  --color-danger-bg: #fce9e3;
+  --color-info: #2f4f6b;
+  --color-info-bg: #e9f0f5;
+  --color-neutral-bg: #ebeae3;
+  --color-sidebar: #1d201c;
+  --color-sidebar-hover: #2b2f29;
+  --color-sidebar-active: #353a32;
+  --color-sidebar-text: #eceee6;
+  --color-sidebar-muted: #a7ad9f;
+  --color-focus: #963923;
+
+  --radius-lg: 10px;
+  --radius-md: 6px;
+  --radius-pill: 999px;
+  --shadow-raised: 0 1px 2px rgb(20 24 18 / 5%), 0 6px 20px rgb(20 24 18 / 5%);
+  --shadow-overlay: 0 30px 90px rgb(15 18 14 / 30%);
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  --sidebar-width: 216px;
+  --topbar-height: 56px;
+  --content-max-width: 1480px;
+}
+
+@media (max-width: 960px) {
+  :root {
+    --sidebar-width: 60px;
+  }
+}

@@ -1,0 +1,171 @@
+.conversation {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-3);
+}
+
+.heading h3 {
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.heading p,
+.meta {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-link);
+}
+
+.stream {
+  display: flex;
+  max-height: 72vh;
+  flex-direction: column;
+  gap: 10px;
+  overflow: auto;
+  padding: 4px 4px 4px 0;
+}
+
+.entry {
+  padding: 12px 14px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  background: var(--color-surface);
+}
+
+.assistant {
+  border-left: 3px solid var(--color-accent);
+}
+
+.user {
+  background: var(--color-info-bg);
+  border-color: #cbdbe6;
+}
+
+.status {
+  background: var(--color-surface-muted);
+}
+
+.tool {
+  padding: 10px 14px;
+  background: #fbfaf6;
+}
+
+.entryHeader {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 6px;
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+}
+
+.entryHeader time {
+  margin-left: auto;
+}
+
+.speaker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 650;
+  color: var(--color-text);
+}
+
+.message {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.toolStatus {
+  padding: 0 7px;
+  border-radius: var(--radius-pill);
+  background: var(--color-neutral-bg);
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.running {
+  background: var(--color-warning-bg);
+  color: var(--color-warning);
+}
+
+.completed {
+  background: var(--color-success-bg);
+  color: var(--color-success);
+}
+
+.failed {
+  background: var(--color-danger-bg);
+  color: var(--color-danger);
+}
+
+.unknown {
+  color: var(--color-text-muted);
+}
+
+.toolSummary {
+  font: 12.5px/1.5 var(--font-mono);
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.toolError {
+  margin-top: 6px;
+  font-size: 13px;
+  color: var(--color-danger);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.toolDetails {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.toolDetails > details {
+  flex: 1 1 100%;
+}
+
+.toolDetails > details:not([open]) {
+  flex: 0 0 auto;
+}
+
+.note {
+  margin-top: 6px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.empty {
+  padding: 36px 20px;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  text-align: center;
+  color: var(--color-text-muted);
+}
+
+.empty strong {
+  color: var(--color-text);
+}

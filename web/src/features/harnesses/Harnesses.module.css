@@ -1,0 +1,57 @@
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-4);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 16px 18px;
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.heading h3 {
+  flex: 1;
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.symbol {
+  display: grid;
+  width: 34px;
+  height: 34px;
+  place-items: center;
+  border-radius: var(--radius-md);
+  background: var(--color-sidebar);
+  color: var(--color-sidebar-text);
+  font: 700 12px var(--font-mono);
+}
+
+.notes {
+  font-size: 13.5px;
+  color: var(--color-text-secondary);
+}
+
+.binary {
+  font: 12px var(--font-mono);
+  color: var(--color-text-muted);
+  overflow-wrap: anywhere;
+}
+
+.efforts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+.error {
+  font-size: 13px;
+  color: var(--color-danger);
+}

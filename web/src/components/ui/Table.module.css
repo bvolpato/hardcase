@@ -1,0 +1,59 @@
+.wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+
+.table th {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-muted);
+  font-size: 12px;
+  font-weight: 650;
+  text-align: left;
+  color: var(--color-text-muted);
+  white-space: nowrap;
+}
+
+.table td {
+  padding: 11px 14px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+
+.table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.table :global(.num) {
+  text-align: right;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover td {
+  background: #faf9f4;
+}
+
+.primary {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+a.primary:hover,
+.primary a:hover {
+  color: var(--color-link);
+}
+
+.secondary {
+  margin-top: 1px;
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

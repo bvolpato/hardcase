@@ -1,0 +1,48 @@
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.counters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 1px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-border);
+}
+
+.counter,
+.counterEmphasis {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px 18px;
+  background: var(--color-surface);
+}
+
+.counterEmphasis {
+  background: #fdf6f2;
+}
+
+.counterLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.counterValue {
+  font: 600 17px var(--font-mono);
+  overflow-wrap: anywhere;
+}
+
+.counterDetail {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.context {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px 20px;
+}

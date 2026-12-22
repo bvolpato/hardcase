@@ -1,0 +1,69 @@
+all: "*"
+quick:
+  - 01-pelican
+  - 02-lamp
+visual:
+  - 01-pelican
+  - 04-customers
+  - 05-pup
+  - 06-ivygrep
+  - 10-rocket
+  - 13-moon-vending-machine
+  - 14-homepage
+  - 17-inference-city
+  - 18-pelican3d
+  - 19-resume-website
+  - 20-speech-coach
+  - 21-firecracker-field-guide
+  - 22-color-vision-studio
+  - 23-reasoning-exam
+  - 24-linear-regression-film
+  - 25-personality-atlas
+apps:
+  - 03-dictate
+  - 07-bits
+  - 10-rocket
+  - 11-drift
+  - 12-typerace
+  - 15-language-model-lab
+  - 16-drag
+  - 17-inference-city
+  - 20-speech-coach
+  - 22-color-vision-studio
+  - 23-reasoning-exam
+  - 25-personality-atlas
+motion:
+  - 10-rocket
+  - 11-drift
+  - 12-typerace
+  - 15-language-model-lab
+  - 16-drag
+  - 17-inference-city
+  - 18-pelican3d
+  - 24-linear-regression-film
+learning:
+  - 15-language-model-lab
+  - 17-inference-city
+  - 20-speech-coach
+  - 21-firecracker-field-guide
+  - 22-color-vision-studio
+  - 23-reasoning-exam
+  - 24-linear-regression-film
+  - 25-personality-atlas
+creative:
+  - 10-rocket
+  - 11-drift
+  - 12-typerace
+  - 13-moon-vending-machine
+  - 14-homepage
+  - 16-drag
+  - 18-pelican3d
+  - 19-resume-website
+  - 20-speech-coach
+websites:
+  - 14-homepage
+  - 19-resume-website
+  - 20-speech-coach
+  - 22-color-vision-studio
+  - 23-reasoning-exam
+  - 25-personality-atlas
