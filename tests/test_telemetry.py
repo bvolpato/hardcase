@@ -933,7 +933,11 @@ def test_reconciled_final_iterations_replace_partial_assistant_counts():
         [
             {
                 "type": "assistant",
-                "message": {"id": "a", "model": "custom-model", "usage": {**iteration, "output_tokens": 1}},
+                "message": {
+                    "id": "a",
+                    "model": "custom-model",
+                    "usage": {**iteration, "output_tokens": 1},
+                },
             },
             {
                 "type": "result",
@@ -960,7 +964,8 @@ def test_reconciled_final_iterations_replace_partial_assistant_counts():
     assert [request["output_tokens"] for request in usage["request_usage"]] == [11, 11]
     assert [request["context_tokens"] for request in usage["request_usage"]] == [122, 122]
     assert all(
-        request["model"] == "custom-model" and request["model_source"] == "single_model_final_aggregate"
+        request["model"] == "custom-model"
+        and request["model_source"] == "single_model_final_aggregate"
         for request in usage["request_usage"]
     )
     assert all(request["service_tier"] == "standard" for request in usage["request_usage"])

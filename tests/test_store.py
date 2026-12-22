@@ -632,7 +632,6 @@ class CostSummaryTests(unittest.TestCase):
         self.assertEqual(summary["by_model"][0]["effort"], PROFILE["effort"])
         self.assertEqual(summary["unknown_runs"], 1)
 
-
     def test_dropin_cases_and_plain_prompts_merge_without_modifying_repo(self):
         with tempfile.TemporaryDirectory() as root_str:
             root = Path(root_str)

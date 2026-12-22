@@ -336,9 +336,7 @@ class Watcher:
             return "Manual review required before runtime capture"
         if self.run_ids is not None:
             case = row.get("case_snapshot") or {}
-            if case.get("data_scope") == "internal" or "internal-data" in (
-                case.get("tags") or []
-            ):
+            if case.get("data_scope") == "internal" or "internal-data" in (case.get("tags") or []):
                 return "Internal-data app needs launch review"
             presentation = row.get("presentation") or {}
             if (

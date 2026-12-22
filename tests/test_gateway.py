@@ -109,9 +109,7 @@ def test_baseten_provider_sends_the_host_key_and_bare_model(monkeypatch, tmp_pat
     assert json.loads(request.content)["model"] == "zai-org/GLM-5.3"
 
 
-def test_rate_limits_are_waited_out_inside_the_gateway_until_the_budget_ends(
-    monkeypatch, tmp_path
-):
+def test_rate_limits_are_waited_out_inside_the_gateway_until_the_budget_ends(monkeypatch, tmp_path):
     statuses = [429, 429, 200, 429]
     calls = []
 

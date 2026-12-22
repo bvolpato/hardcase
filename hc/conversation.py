@@ -704,7 +704,9 @@ class _Projection:
         return False
 
     def event(self, event, offset):
-        timestamp = _timestamp(event.get("timestamp"), event.get("timestamp_ms"), event.get("created_at"))
+        timestamp = _timestamp(
+            event.get("timestamp"), event.get("timestamp_ms"), event.get("created_at")
+        )
         # Claude's stream_event wraps a mapping under the same key.
         if isinstance(event.get("event"), str):
             return self.agy(event, offset, timestamp)
