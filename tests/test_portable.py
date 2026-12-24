@@ -271,9 +271,7 @@ class PortableTests(unittest.TestCase):
                 (prefix / "evidence/preview.png").as_posix(),
             },
         )
-        self.local.save_case(
-            "example", CASE.replace("data_scope: none", "data_scope: internal")
-        )
+        self.local.save_case("example", CASE.replace("data_scope: none", "data_scope: internal"))
         result = hydrate_results(self.local, self.destination)
         self.assertEqual(result["imported"], [run["id"]])
         imported = self.local.run(run["id"])
@@ -302,9 +300,7 @@ class PortableTests(unittest.TestCase):
 
     def test_current_case_restriction_blocks_historical_noninternal_snapshot(self):
         self.run_record()
-        self.store.save_case(
-            "example", CASE.replace("data_scope: none", "data_scope: internal")
-        )
+        self.store.save_case("example", CASE.replace("data_scope: none", "data_scope: internal"))
         manifest = export_results(self.store, self.destination)
         self.assertEqual(manifest["runs"], [])
         self.assertIn("Current case", manifest["exclusions"][0]["reason"])
@@ -485,9 +481,7 @@ class PortableTests(unittest.TestCase):
     def test_hydrate_rechecks_target_case_policy(self):
         self.run_record()
         export_results(self.store, self.destination)
-        self.local.save_case(
-            "example", CASE.replace("data_scope: none", "data_scope: internal")
-        )
+        self.local.save_case("example", CASE.replace("data_scope: none", "data_scope: internal"))
         with self.assertRaisesRegex(ValueError, "Current case"):
             hydrate_results(self.local, self.destination)
         self.assertFalse(self.local.runs_dir.exists())

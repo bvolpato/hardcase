@@ -711,7 +711,7 @@ def test_effective_prompt_leaves_source_unchanged_and_keeps_model_safety_contrac
     assert f"Hardcase selected {MODEL} at reasoning effort high" in prompt
     # "Use exactly X ... report the exact error" made models that believe they are X' refuse tasks.
     assert "never substitute" not in prompt
-    assert "at most 8 concurrent read-only queries" in prompt
+    assert "bounded read-only queries" in prompt
 
 
 class FakeChild:

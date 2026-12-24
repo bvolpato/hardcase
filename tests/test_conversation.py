@@ -850,7 +850,9 @@ def test_grok_tool_calls_project_cleanly_and_hide_thinking(tmp_path, run):
     projected = conversation.build_conversation(tmp_path, run)
     assert "SECRET_REASONING" not in json.dumps(projected)
     assert projected["hidden_events"] >= 1
-    assert [(entry["role"], entry["tool_name"], entry["tool_status"]) for entry in projected["entries"]] == [
+    assert [
+        (entry["role"], entry["tool_name"], entry["tool_status"]) for entry in projected["entries"]
+    ] == [
         ("tool", "write", "completed"),
         ("tool", "shell", "completed"),
         ("assistant", None, None),
