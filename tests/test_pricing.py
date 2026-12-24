@@ -336,9 +336,9 @@ def test_cache_write_ttl_split_charges_one_hour_and_five_minutes_separately():
     assert result["components"]["cache_write"] == pytest.approx(0.00775)
     assert result["cost_usd"] == pytest.approx(0.00915)
     usage.pop("cache_creation_1h_input_tokens")
-    assert estimate_run(run(usage, model="claude-opus-5-5"), PRICING)[
-        "cost_usd"
-    ] == pytest.approx(result["cost_usd"])
+    assert estimate_run(run(usage, model="claude-opus-5-5"), PRICING)["cost_usd"] == pytest.approx(
+        result["cost_usd"]
+    )
     usage.pop("cache_creation_5m_input_tokens")
     unknown = estimate_run(run(usage, model="claude-opus-5-5"), PRICING)
     assert unknown["cost_usd"] is None

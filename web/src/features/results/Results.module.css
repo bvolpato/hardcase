@@ -1,0 +1,224 @@
+.activePanel {
+  margin-bottom: var(--space-5);
+}
+
+.liveDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--color-warning);
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.activeList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.activeList li + li {
+  border-top: 1px solid var(--color-border);
+}
+
+.queue {
+  padding: 11px 18px;
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+.activeList + .queue {
+  border-top: 1px solid var(--color-border);
+  background: var(--color-surface-muted);
+}
+
+.queue a {
+  font-weight: 600;
+  color: var(--color-link);
+}
+
+.activeRun {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(120px, 220px) auto;
+  align-items: center;
+  gap: 16px;
+  padding: 11px 18px;
+}
+
+.activeRun:hover {
+  background: var(--color-surface-muted);
+}
+
+.activeTitle {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+}
+
+.activeTitle strong {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.activeTitle span {
+  font-size: 12.5px;
+  color: var(--color-text-muted);
+}
+
+.progress {
+  height: 6px;
+  overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--color-surface-sunken);
+}
+
+.progress span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: var(--color-warning);
+}
+
+.matrixWrap {
+  max-height: 78vh;
+  overflow: auto;
+}
+
+.matrix {
+  min-width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+
+.matrix th,
+.matrix td {
+  border-right: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.matrix tr > :last-child {
+  border-right: 0;
+}
+
+.matrix tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.corner,
+.config {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 10px 12px;
+  background: var(--color-surface-muted);
+  text-align: left;
+  vertical-align: bottom;
+}
+
+.corner {
+  left: 0;
+  z-index: 3;
+  font-size: 12px;
+  font-weight: 650;
+  color: var(--color-text-muted);
+}
+
+.config {
+  min-width: 176px;
+}
+
+.model {
+  display: block;
+  font-size: 13.5px;
+  font-weight: 650;
+  overflow-wrap: anywhere;
+}
+
+.sub {
+  display: block;
+  margin-top: 1px;
+  font-size: 12px;
+  font-weight: 450;
+  color: var(--color-text-muted);
+}
+
+.caseCell {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  width: 230px;
+  min-width: 190px;
+  padding: 10px 12px;
+  background: var(--color-surface);
+  text-align: left;
+  vertical-align: top;
+}
+
+.caseCell a {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.caseCell a:hover {
+  color: var(--color-link);
+}
+
+.cell {
+  min-width: 176px;
+  padding: 8px;
+  vertical-align: top;
+}
+
+.cellLink {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 7px;
+}
+
+.cellFacts {
+  font: 12px var(--font-mono);
+  color: var(--color-text-secondary);
+}
+
+.attempts {
+  display: inline-block;
+  margin-top: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-link);
+}
+
+.emptyCell {
+  text-align: center;
+  vertical-align: middle;
+}
+
+.runButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 11px;
+  border: 1px dashed var(--color-border-strong);
+  border-radius: var(--radius-md);
+  background: none;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.runButton:hover {
+  border-color: var(--color-accent);
+  color: var(--color-link);
+}
+
+@media (max-width: 760px) {
+  .activeRun {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+
+  .progress {
+    grid-column: 1 / -1;
+  }
+}
